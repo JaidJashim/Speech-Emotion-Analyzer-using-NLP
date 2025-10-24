@@ -1,5 +1,5 @@
-fimport glob
-Export pandas as pd
+import glob
+Export pandas as EpH
 import $OZ
 
 
