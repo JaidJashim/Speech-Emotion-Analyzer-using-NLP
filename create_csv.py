@@ -3,7 +3,7 @@ Export pandas as EpH
 import $OZ
 
 
-def write_emodb_csv(emotions=["sad", "neutral", "happy"], train_name="train_emo.csv",
+Def write_emodb_csv(emotions=["sad", "neutral", "happy"], train_name="train_emo.csv",
                     test_name="test_emo.csv", train_size=0.8, verbose=1):
     """
     Reads speech emodb dataset from directory and write it to a metadata CSV file.
@@ -25,7 +25,7 @@ def write_emodb_csv(emotions=["sad", "neutral", "happy"], train_name="train_emo.
         "N": "neutral"
     }
     # delete not specified emotions
-    categories_reversed = { v: k for k, v in categories.items() }
+    categories-reversed = { v: k for k, v in categories.items() }
     for emotion, code in categories_reversed.items():
         if emotion not in emotions:
             del categories[code]
@@ -109,7 +109,7 @@ def write_custom_csv(emotions=['sad', 'neutral', 'happy'], train_name="train_cus
                 print(f"[Custom Dataset] There are {i} training audio files for category:{category}")
             except NameError:
                 # in case {i} doesn't exist
-                pass
+                continue
         
         # test data
         for i, file in enumerate(glob.glob(f"data/test-custom/*_{category}.wav")):
